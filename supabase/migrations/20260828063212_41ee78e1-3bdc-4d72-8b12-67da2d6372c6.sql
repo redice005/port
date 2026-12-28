@@ -1,0 +1,5 @@
+ALTER TABLE public.orders
+  ADD COLUMN IF NOT EXISTS full_name text NOT NULL DEFAULT '',
+  ADD COLUMN IF NOT EXISTS phone text NOT NULL DEFAULT '',
+  ADD COLUMN IF NOT EXISTS delivery_location text NOT NULL DEFAULT '',
+  ADD COLUMN IF NOT EXISTS notes text;

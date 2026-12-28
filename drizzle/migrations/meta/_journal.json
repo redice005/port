@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1790365915260,
+      "tag": "0000_add_deposit_payment",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1790365932132,
+      "tag": "0001_protect_payment_fields",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1790365942984,
+      "tag": "0002_protect_payment_fields_insert",
+      "breakpoints": true
+    }
+  ]
+}
